@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "*.txt": "plaintext"
+    },
+    "[plaintext]": {
+        "editor.fontFamily": "'Px437 Acer VGA 8x8'",
+        "editor.fontSize": 10,
+        "editor.lineHeight": 10,
+        "editor.letterSpacing": 0,
+        "editor.fontLigatures": false
+    }
+}
